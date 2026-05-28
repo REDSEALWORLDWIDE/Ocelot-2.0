@@ -1,0 +1,7 @@
+name=OFFLINE Debug Read Pack
+description=Safe read-only preset. Reads configured offline test keys if you add them to TU75.profile. This does not write memory.
+offlineonly=true
+operation.1=read|PlayerMoveSpeed|4|Read configured movement speed key.
+operation.2=read|PlayerJumpVelocity|4|Read configured jump velocity key.
+operation.3=read|PlayerGravityScale|4|Read configured gravity scale key.
+operation.4=read|WorldTimeOfDay|4|Read configured world time key.

@@ -1,0 +1,8 @@
+# Ocelot active host/offline preset - no live TU75 cheat offsets included.
+name=Speed Changer
+description=Enabled host/offline preset entry for testing speed-related preset building in Mock mode.
+offlineonly=true
+hostonly=true
+requiremocktransport=true
+operation.1=command|ocelot.speed.demo||Mock-only speed preset trigger
+operation.2=command|ocelot.builder.tip Use float32 big-endian for movement multipliers.||Builder tip

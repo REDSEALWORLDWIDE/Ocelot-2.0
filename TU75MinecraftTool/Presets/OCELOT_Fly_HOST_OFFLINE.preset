@@ -1,0 +1,8 @@
+# Ocelot active host/offline preset - no live TU75 cheat offsets included.
+name=Fly / Gravity Test
+description=Enabled host/offline preset entry for building physics experiments in Mock mode.
+offlineonly=true
+hostonly=true
+requiremocktransport=true
+operation.1=command|ocelot.fly.demo||Mock-only flight/gravity preset trigger
+operation.2=command|ocelot.builder.tip Keep physics presets mock-only until all addresses are personally verified offline.||Builder tip

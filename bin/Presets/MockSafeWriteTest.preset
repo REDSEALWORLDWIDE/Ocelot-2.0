@@ -1,0 +1,7 @@
+# Safe preset: only allowed in Mock / No Console mode.
+# This proves the preset pipeline works without touching a real console.
+name=Mock Safe Write Test
+description=Mock-only test that writes DE AD BE EF to mock address 0. Does not run against a console.
+offlineonly=true
+operation.1=write|0x00000000|DE AD BE EF|Mock pipeline test
+operation.2=read|0x00000000|16|Read mock bytes back

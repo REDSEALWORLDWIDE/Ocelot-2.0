@@ -1,0 +1,8 @@
+# Ocelot active host/offline preset - no live TU75 cheat offsets included.
+name=Jump Height Changer
+description=Enabled host/offline preset entry for testing the preset system. Uses Mock command flow by default; replace with your own verified legal/offline TU75 values only.
+offlineonly=true
+hostonly=true
+requiremocktransport=true
+operation.1=command|ocelot.jumpheight.demo||Mock-only jump height preset trigger
+operation.2=command|ocelot.builder.tip Jump values are easiest to create with Number -> Hex float32 big-endian.||Builder tip

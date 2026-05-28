@@ -1,0 +1,5 @@
+# Safe preset: sends a basic XBDM command to confirm the connection works.
+name=Connection Ping / Magic Command
+description=Harmless connection test. It sends the XBDM magic command and logs the response.
+offlineonly=false
+operation.1=command|magic||Connection test command

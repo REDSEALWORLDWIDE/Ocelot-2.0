@@ -1,0 +1,8 @@
+# Ocelot active host/offline preset - no live TU75 cheat offsets included.
+name=Xray / Render Test
+description=Enabled host/offline preset entry for render-visibility experimentation in Mock mode only.
+offlineonly=true
+hostonly=true
+requiremocktransport=true
+operation.1=command|ocelot.xray.demo||Mock-only render test preset trigger
+operation.2=command|ocelot.builder.tip This package does not ship bypasses or live render cheat bytes.||Builder tip

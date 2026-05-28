@@ -1,0 +1,8 @@
+# Ocelot active host/offline preset - no live TU75 cheat offsets included.
+name=Combat Range / Kill Aura Placeholder
+description=Enabled host/offline preset entry for UI testing only. No target scanning or auto-attack logic is included.
+offlineonly=true
+hostonly=true
+requiremocktransport=true
+operation.1=command|ocelot.combatrange.demo||Mock-only combat range preset trigger
+operation.2=command|ocelot.builder.tip No target scanning or automation is included; use only legal offline values you create.||Builder tip
